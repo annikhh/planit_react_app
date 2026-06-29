@@ -1,0 +1,40 @@
+export const translations = {
+  ka: {
+    home: "მთავარი",
+    planner: "დაგეგმვა",
+    settings: "პარამეტრები",
+    welcome: "მოგესალმებით!",
+    dailyQuote: "დღის ციტატა (API):",
+    myPlans: "ჩემი გეგმები",
+    activity: "აქტივობა...",
+    addTask: "დამატება",
+    noTasks: "სია ცარიელია",
+    language: "ენა",
+    theme: "თემა",
+    darkMode: "ბნელი რეჟიმი",
+    lightMode: "ნათელი რეჟიმი",
+    errorBoth: "გთხოვთ შეავსოთ ველები!",
+    ok: "გასაგებია",
+    edit: "რედაქტირება",
+    save: "შენახვა"
+  },
+  en: {
+    home: "Home",
+    planner: "Planner",
+    settings: "Settings",
+    welcome: "Welcome!",
+    dailyQuote: "Daily Quote (API):",
+    myPlans: "My Plans",
+    activity: "Activity...",
+    addTask: "Add",
+    noTasks: "List is empty",
+    language: "Language",
+    theme: "Theme",
+    darkMode: "Dark Mode",
+    lightMode: "Light Mode",
+    errorBoth: "Please fill all fields!",
+    ok: "Got it",
+    edit: "Edit",
+    save: "Save"
+  }
+};
